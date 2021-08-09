@@ -1,3 +1,4 @@
+pakage.json<br/>
   "scripts": {<br/>
     "dev": "next -p 3001",<br/>
   },<br/>
