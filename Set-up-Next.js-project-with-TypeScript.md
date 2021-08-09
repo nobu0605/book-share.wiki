@@ -1,0 +1,1 @@
+https://github.com/nobu0605/weather-app/wiki/Set-up-Next.js-project-with-TypeScript
